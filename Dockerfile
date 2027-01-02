@@ -18,7 +18,7 @@ USER app
 
 # -----------------------------------------------------------------------------
 
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build-base
+FROM mcr.microsoft.com/dotnet/sdk:11.0@sha256:7de6e0973ac8baa9af23acc32c63d6de85604c5ca4371b5af729264520033bd8 AS build-base
 WORKDIR /src
 
 ARG OSU_COMMIT_HASH
